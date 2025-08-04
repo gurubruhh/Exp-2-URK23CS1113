@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Aid Kit Tips and Tricks</title>
+</head>
+<body>
+  <!-- Main Container -->
+  <div>
+    <h1>First Aid Kit Tips and Tricks - Online Registration</h1>
+
+    <!-- Online Registration Form -->
+    <form action="/serverlogic" method="post">
+      <!-- Personal Information -->
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <div>
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required autofocus maxlength="50">
+        </div>
+
+        <div>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+        </div>
+
+        <div>
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}">
+        </div>
+
+        <div>
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required>
+        </div>
+
+        <div>
+          <label for="age">Age:</label>
+          <input type="number" id="age" name="age" min="10" max="100" required>
+        </div>
+
+        <div>
+          <label for="password">Create Password:</label>
+          <input type="password" id="password" name="password" placeholder="At least 6 characters" required pattern=".{6,}">
+        </div>
+
+      </fieldset>
+
+      <!-- Preferences -->
+      <fieldset>
+        <legend>First Aid Preferences</legend>
+
+        <div>
+          <label for="search">Search First Aid Topics:</label>
+          <input type="search" id="search" name="search" placeholder="e.g. CPR, burns" required>
+        </div>
+
+        <div>
+          <label for="website">Your Health Blog/Website:</label>
+          <input type="url" id="website" name="website" placeholder="https://example.com" required>
+        </div>
+
+        <div>
+          <label>Preferred Contact Method:</label>
+          <input type="radio" id="contact-email" name="contactmethod" value="email" required>
+          <label for="contact-email">Email</label>
+          <input type="radio" id="contact-phone" name="contactmethod" value="phone">
+          <label for="contact-phone">Phone</label>
+        </div>
+
+        <div>
+          <label>First Aid Areas of Interest:</label>
+          <input type="checkbox" id="cpr" name="interest_cpr" value="CPR">
+          <label for="cpr">CPR</label>
+
+          <input type="checkbox" id="burns" name="interest_burns" value="Burns">
+          <label for="burns">Burns</label>
+
+          <input type="checkbox" id="fractures" name="interest_fractures" value="Fractures">
+          <label for="fractures">Fractures</label>
+
+          <input type="checkbox" id="bites" name="interest_bites" value="Bites">
+          <label for="bites">Bites</label>
+        </div>
+
+        <div>
+          <label for="experience">Describe your first aid experience:</label><br>
+          <textarea id="experience" name="experience" rows="4" cols="50" placeholder="Tell us your experience or knowledge..." required></textarea>
+        </div>
+
+        <div>
+          <label for="level">Your Skill Level:</label>
+          <select id="level" name="level" required>
+            <option value="">--Select Skill Level--</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+            <option value="professional">Professional</option>
+            <option value="trainer">Trainer</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="upload">Upload a Certificate or ID:</label>
+          <input type="file" id="upload" name="upload" required>
+        </div>
+
+        <div>
+          <label for="progress">Form Completion Progress:</label><br>
+          <progress id="progress" value="70" max="100">70%</progress>
+        </div>
+
+      </fieldset>
+
+      <!-- Submit Section -->
+      <fieldset>
+        <legend>Submit</legend>
+        <div>
+          <input type="submit" value="Register">
+          <input type="reset" value="Clear Form">
+        </div>
+      </fieldset>
+    </form>
+
+    <!-- Page Footer -->
+    <!-- This is a sample comment in HTML5 -->
+    <p>Thank you for registering with First Aid Kit Tips and Tricks!</p>
+  </div>
+</body>
+</html>
